@@ -17,8 +17,8 @@
         ;; hive-spi.log.ports optional adapter picks up, so a JVM consumer
         ;; keeps timbre-formatted diagnostics.
         com.taoensso/timbre {:mvn/version "6.8.0"}
-        io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
-        io.github.hive-agi/hive-spi {:mvn/version "1.6.2"}}
+        io.github.hive-agi/hive-dsl {:mvn/version "0.8.6"}
+        io.github.hive-agi/hive-spi {:mvn/version "1.6.4"}}
 
  :aliases
  {:test {:extra-paths ["test"]
@@ -28,8 +28,8 @@
                       ;; Malli's regex-schema generator is an optional bridge
                       ;; used by hive-schemas.test for Sha256 fixtures.
                       com.gfredericks/test.chuck {:mvn/version "0.2.15"}
-                      io.github.hive-agi/hive-test {:mvn/version "0.6.3"}
-                      io.github.hive-agi/hive-schemas {:mvn/version "0.2.6"}}
+                      io.github.hive-agi/hive-test {:mvn/version "0.6.4"}
+                      io.github.hive-agi/hive-schemas {:mvn/version "0.2.7"}}
          :main-opts ["-m" "cognitect.test-runner"]
          :exec-fn cognitect.test-runner.api/test}
 
