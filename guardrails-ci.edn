@@ -1,0 +1,6 @@
+;; Guardrails config for the :guardrails alias (clojure -M:test:guardrails).
+;; Only read when -Dguardrails.enabled is set; without it guardrails is inert.
+{:throw?                 true
+ :guardrails/compact?    true
+ :guardrails/trace?      false
+ :guardrails/stack-trace :none}

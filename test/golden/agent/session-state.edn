@@ -1,0 +1,16 @@
+{"\"nope\"" {:variant nil, :terminal? false, :active? false},
+ "\"session/done\""
+ {:variant :session/done, :terminal? true, :active? false},
+ "42" {:variant nil, :terminal? false, :active? false},
+ ":session/aborted"
+ {:variant :session/aborted, :terminal? true, :active? false},
+ ":session/bogus" {:variant nil, :terminal? false, :active? false},
+ ":session/done"
+ {:variant :session/done, :terminal? true, :active? false},
+ ":session/errored"
+ {:variant :session/errored, :terminal? true, :active? false},
+ ":session/idle"
+ {:variant :session/idle, :terminal? false, :active? true},
+ ":session/running"
+ {:variant :session/running, :terminal? false, :active? true},
+ "nil" {:variant nil, :terminal? false, :active? false}}

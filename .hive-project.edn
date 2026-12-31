@@ -1,0 +1,6 @@
+{:project-id "hive-contracts"
+ :parent "hive"
+ :description "L0 contract surface between hive components — cljc ports and schemas for role, agent, workflow (ast/planner/facts) and the event backbone, each with a Noop implementation whose return matches the providers degraded shape."
+ :language :clojure
+ :tags ["contracts" "ports" "cljc" "l0" "noop"]
+ :carto {:source-roots ["src" "test"]}}

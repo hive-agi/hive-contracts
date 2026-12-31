@@ -1,0 +1,15 @@
+;; The freeze policy for hive-contracts. Read by `clojure -T:build freeze-check`
+;; (hive-build.api/freeze-check), which runs BEFORE bump/deploy in release.yml.
+;;
+;; hive-contracts holds the contracts between hive components, which pin a seam here and forget it. What keeps that seam
+;; stable is the compatibility rule below: a release only ADDS names, and a
+;; removal or a narrowed arity is refused unless the commit declares the break.
+;;
+;; There is no minimum time between releases: a
+;; project that needs a new contract gets it when it is merged.
+{:policy/version 1
+
+ :cadence {:mode :on-merge}
+
+ :compatibility {:additive-only? true
+                 :break-marker "BREAKING-CHANGE:"}}

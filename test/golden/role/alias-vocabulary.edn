@@ -1,0 +1,8 @@
+{"\"claude-raw-id\"" "claude-raw-id",
+ "42" nil,
+ ":fable" "claude-fable-5-1",
+ ":haiku" "claude-haiku-5-5",
+ ":inherit" nil,
+ ":opus" "claude-opus-5-5",
+ ":sonnet" "claude-sonnet-5-5",
+ ":unknown" nil}

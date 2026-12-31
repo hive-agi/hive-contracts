@@ -1,0 +1,5 @@
+{:steps
+ [{:step :empty, :set? false, :id :noop}
+  {:step :installed, :set? true, :id :recording}
+  {:step :cleared, :set? false, :id :noop}],
+ :watch [[false true] [true false]]}

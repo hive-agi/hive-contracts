@@ -1,0 +1,30 @@
+;; Namespaces that MUST load on cljw. Measured 2026-08-18 against
+;; ClojureWasm v1.10.9 (ReleaseSafe, wasm) by process EXIT CODE (a printed
+;; marker lies — cljw echoes the failing source line back). run.sh fails when
+;; one of these stops loading, and reports any namespace that starts loading.
+;;
+;; Build mode is recorded because --version does NOT distinguish builds: two
+;; binaries of the same source version, one ReleaseSafe and one ReleaseFast
+;; carrying other work, both self-report "ClojureWasm v1.10.9". run.sh prints
+;; the full version line, so compare it against this one before reading a
+;; disagreement as a regression.
+;;
+;; Absent, and why — every one is missing host surface, not our code:
+;;   hive-contracts.workflow.planner
+;;     malli.transform -> Float/parseFloat; ClojureWasm has no java.lang.Float.
+{:must-load
+ [hive-contracts.agent.ports
+  hive-contracts.agent.session-state
+  hive-contracts.candidate.lifecycle
+  hive-contracts.candidate.world
+  hive-contracts.event-backbone
+  hive-contracts.lattice
+  hive-contracts.ports
+  hive-contracts.registry
+  hive-contracts.role.card
+  hive-contracts.role.ports
+  hive-contracts.schema
+  hive-contracts.workflow.ast
+  hive-contracts.workflow.facts
+  hive-contracts.workflow.ports
+  hive-contracts.workflow.progress]}

@@ -1,0 +1,23 @@
+{:faithful
+ [[:lifecycle/absent-before-create true]
+  [:lifecycle/exists-after-create true]
+  [:lifecycle/connect-answers-a-conn true]
+  [:migrate/first-run-applies true]
+  [:migrate/to-version-n-applies-only-the-new true]
+  [:migrate/result-shape true]
+  [:migrate/idempotent true]
+  [:migrate/applied-migrations true]
+  [:transact/report-shape true]
+  [:pull/lookup-ref-resolves true]
+  [:q/relation-with-input true]
+  [:transact/identity-upsert-replaces-cardinality-one true]
+  [:pull/star true]
+  [:db/values-are-immutable true]
+  [:temporal/basis-advances true]
+  [:temporal/as-of-sees-the-past true]
+  [:temporal/since-sees-only-later true]
+  [:temporal/history-carries-retractions true]
+  [:transact/retract true]
+  [:lifecycle/release-answers-nil true]
+  [:lifecycle/absent-after-delete true]],
+ :as-of-lies [:temporal/as-of-sees-the-past]}
