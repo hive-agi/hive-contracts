@@ -1,5 +1,14 @@
 # hive-contracts
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-contracts.svg)](https://clojars.org/io.github.hive-agi/hive-contracts)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-contracts)](https://cljdoc.org/d/io.github.hive-agi/hive-contracts/CURRENT)
+[![CI](https://github.com/hive-agi/hive-contracts/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-contracts/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The contracts between hive components: `cljc` protocols and Malli schemas for
 roles, agents, workflows, storage and the event backbone. A component depends on
 this library and not on the component that provides the behaviour.
